@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">🎓 Passionate about Data Science & Data Analysis – always exploring insights hidden in data.<br><br>💻 Currently working on software development projects with a focus on building practical, data-driven applications.<br><br>📊 Interested in topics like machine learning, data visualization, and analytics.<br><br>🌱 Continuously learning and experimenting with new tools, frameworks, and technologies.<br><br>🤝 Open to collaboration on projects related to data science, backend development, or full-stack applications.</p>
+<p align="left">🎓 Passionate about Data Science & Data Analysis – always exploring insights hidden in data.<br><br>💻 Currently working on software development projects with a focus on building practical, data-driven applications.<br><br>📊 Interested in topics like machine learning, data visualization, and analytics.<br><br>🌱 Continuously learning and experimenting with new tools, frameworks, and technologies.<br>
 
 ###
 
